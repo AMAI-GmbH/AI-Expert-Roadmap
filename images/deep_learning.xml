@@ -464,6 +464,11 @@
             <mxGeometry x="82" y="1050" width="170" height="40" as="geometry" />
           </mxCell>
         </UserObject>
+        <UserObject label="NeuraLab" link="https://github.com/papanya02/neuralab" id="neuralab-tool">
+         <mxCell style="rounded=1;whiteSpace=nowrap;html=1;fillColor=#1F6286;fontColor=#FFFFFF;textDirection=ltr;shadow=1;" parent="jhC989v31fuuEPfAI_ox-1" vertex="1">
+            <mxGeometry x="82" y="1920" width="170" height="40" as="geometry" />
+          </mxCell>
+        </UserObject>
       </root>
     </mxGraphModel>
   </diagram>
