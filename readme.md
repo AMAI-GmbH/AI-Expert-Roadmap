@@ -64,6 +64,8 @@ The purpose of these roadmaps is to give you an idea about the landscape and to 
 
 ## Deep Learning Roadmap
 
+- [arXiv Preprints Research MCP](https://www.mcpstamp.com/free-servers/arxiv-preprints-research-mcp/) - Free Model Context Protocol server for searching and reading arXiv machine learning and AI preprints inside coding agents.
+
 <p align="center">
   <a href="https://i.am.ai/roadmap#deep-learning-roadmap?utm_source=GitHub&utm_medium=Referral&utm_campaign=AI+Expert+Roadmap+DeepLearning" target="_blank">
       <img src="./images/deep_learning.svg"/>
